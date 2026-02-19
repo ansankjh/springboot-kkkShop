@@ -3,9 +3,9 @@
 <html>
 	<head>
 		<meta charset="UTF-8">
-		<title>Insert title here</title>
+		<title>kkk shop 회원가입</title>
 	</head>
 	<body>
-		<h1>메인페이지</h1>
+		
 	</body>
 </html>
