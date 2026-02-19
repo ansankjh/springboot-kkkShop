@@ -1,0 +1,28 @@
+server:
+  port: 8080 # 서버 포트 번호 (기본값 8080)
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+spring:
+  # 1. Oracle XE 데이터베이스 설정
+  datasource:
+    driver-class-name: oracle.jdbc.OracleDriver
+    url: jdbc:oracle:thin:@localhost:1521:xe # XE 버전의 경우 마지막이 :xe 또는 /xe
+    username: SEED # DB 사용자 아이디
+    password: SEED # DB 비밀번호
+
+  # 2. JSP 뷰 리졸버 설정
+  mvc:
+    view:
+      prefix: /WEB-INF/views/ # JSP 파일 위치 경로
+      suffix: .jsp           # 파일 확장자
+
+# 3. MyBatis 설정
+mybatis:
+  mapper-locations: classpath:mappers/**/*.xml # Mapper XML 파일 위치
+  type-aliases-package: com.example.demo.model # DTO/VO 패키지 경로 (패키지명 생략 가능하게 함)
+  configuration:
+    map-underscore-to-camel-case: true # DB의 snake_case를 Java의 camelCase로 자동 매핑
