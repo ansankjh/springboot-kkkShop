@@ -8,7 +8,7 @@
 	<body>
 		<div style="text-align:right;">
 			<a href="/shop/login">로그인</a>
-			<a>회원가입</a>
+			<a href="/shop/add">회원가입</a>
 			<a>고객센터</a>
 		</div>
 		<h1 style="text-align:center;">

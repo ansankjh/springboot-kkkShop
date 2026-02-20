@@ -26,3 +26,8 @@ mybatis:
   type-aliases-package: com.example.demo.model # DTO/VO 패키지 경로 (패키지명 생략 가능하게 함)
   configuration:
     map-underscore-to-camel-case: true # DB의 snake_case를 Java의 camelCase로 자동 매핑
+
+logging:
+  level:
+    root: INFO
+    com.example.demo: DEBUG      # 내 코드 패키지
